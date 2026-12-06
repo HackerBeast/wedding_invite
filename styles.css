@@ -251,7 +251,7 @@ html[lang="mr"] .no-gifts { font-family: var(--devanagari), serif; font-size: 12
   .brand-monogram { font-size: 27px; }
   .main-nav { display: none; }
   .language-switch { margin-left: auto; }
-  .hero { width: 100%; min-height: auto; padding: 40px 24px 65px; display: flex; flex-direction: column-reverse; gap: 38px; }
+  .hero { width: 100%; min-height: auto; padding: 40px 24px 65px; display: flex; flex-direction: column; gap: 38px; }
   .hero-image-wrap { width: min(100%, 440px); margin-inline: auto; }
   .hero-image-frame { padding: 8px; transform: rotate(.5deg); }
   .hero-image-frame img { height: auto; aspect-ratio: 4 / 4.7; object-position: center 27%; }
@@ -426,10 +426,10 @@ html[lang="mr"] .family-group-figure figcaption {
 .hosts-heading { margin-bottom: 42px; }
 html[lang="mr"] .hosts-heading .section-title { font-size: clamp(30px, 3.7vw, 42px); }
 .hosts-grid {
-  width: min(720px, 100%);
+  width: min(1160px, 100%);
   margin: 0 auto;
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: clamp(20px, 4vw, 42px);
 }
 .host-card {
@@ -477,6 +477,8 @@ html:not([lang="mr"]) .host-card h3 { font-family: var(--sans); font-size: 16px;
 
 @media (max-width: 1050px) {
   .welcoming-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hosts-grid { width: min(720px, 100%); grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 @media (max-width: 620px) {
   .welcoming-grid { grid-template-columns: 1fr; gap: 12px; }
